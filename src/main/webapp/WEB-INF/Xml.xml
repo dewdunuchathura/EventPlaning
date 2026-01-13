@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+     <servlet>
+     	<servlet-name>InsertServlet </servlet-name>
+     	<servlet-class>EventplanningSystem.InsertServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>InsertServlet</servlet-name>
+     	<url-pattern>/InsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+         <servlet>
+     	<servlet-name>GetAllServlet </servlet-name>
+     	<servlet-class>EventplanningSystem.GetAllServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>GetAllServlet</servlet-name>
+     	<url-pattern>/GetAllServlet</url-pattern>
+     </servlet-mapping>
+
+     <servlet>
+     	<servlet-name>UpdateServlet </servlet-name>
+     	<servlet-class>EventplanningSystem.UpdateServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UpdateServlet</servlet-name>
+     	<url-pattern>/UpdateServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>DeleteServlet</servlet-name>
+     	<servlet-class>EventplanningSystem.DeleteServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>DeleteServlet</servlet-name>
+     	<url-pattern>/DeleteServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+        <servlet-name>EventAddServlet</servlet-name>
+        <servlet-class>EventManagement.EventAddServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EventAddServlet</servlet-name>
+        <url-pattern>/EventAddServlet</url-pattern>
+    </servlet-mapping>
+    
+       <servlet>
+        <servlet-name>EventGetAllServlet</servlet-name>
+        <servlet-class>EventManagement.EventGetAllServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EventGetAllServlet</servlet-name>
+        <url-pattern>/EventGetAllServlet</url-pattern>
+    </servlet-mapping>
+    
+        <servlet>
+        <servlet-name>EventUpdateServlet</servlet-name>
+        <servlet-class>EventManagement.EventUpdateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EventUpdateServlet</servlet-name>
+        <url-pattern>/EventUpdateServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+    <servlet-name>EventDeleteServlet</servlet-name>
+    <servlet-class>EventManagement.EventDeleteServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	    <servlet-name>EventDeleteServlet</servlet-name>
+	    <url-pattern>/EventDeleteServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>EventRequestServlet</servlet-name>
+    <servlet-class>EventManagement.EventRequestServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	    <servlet-name>EventRequestServlet</servlet-name>
+	    <url-pattern>/EventRequestServlet</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Get All Requests -->
+    <servlet>
+        <servlet-name>RequestGetAllServlet</servlet-name>
+        <servlet-class>EventManagement.RequestGetAllServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RequestGetAllServlet</servlet-name>
+        <url-pattern>/RequestGetAllServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    	<servlet>
+     	<servlet-name>EventUiServlet</servlet-name>
+     	<servlet-class>EventManagement.EventUiServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>EventUiServlet</servlet-name>
+     	<url-pattern>/EventUiServlet</url-pattern>
+     </servlet-mapping>
+
+    <!-- Delete Request -->
+    <servlet>
+        <servlet-name>RequestDeleteServlet</servlet-name>
+        <servlet-class>EventManagement.RequestDeleteServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RequestDeleteServlet</servlet-name>
+        <url-pattern>/RequestDeleteServlet</url-pattern>
+    </servlet-mapping>
+
+
+	    <servlet>
+        <servlet-name>UpdateRequestServlet</servlet-name>
+        <servlet-class>EventManagement.UpdateRequestServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateRequestServlet</servlet-name>
+        <url-pattern>/UpdateRequestServlet</url-pattern>
+    </servlet-mapping>
+
+	
+	<servlet>
+     	<servlet-name> UserInsertServlet</servlet-name>
+     	<servlet-class>UserPackage.UserInsertServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UserInsertServlet</servlet-name>
+     	<url-pattern>/UserInsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     <servlet>
+     	<servlet-name> LoginServlet</servlet-name>
+     	<servlet-class>UserPackage.LoginServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>LoginServlet</servlet-name>
+     	<url-pattern>/LoginServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+      <servlet>
+     	<servlet-name> LogoutServlet</servlet-name>
+     	<servlet-class>UserPackage.LogoutServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>LogoutServlet</servlet-name>
+     	<url-pattern>/LogoutServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name> profileServlet</servlet-name>
+     	<servlet-class>UserPackage.profileServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>profileServlet</servlet-name>
+     	<url-pattern>/profileServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name> UpdateProfileServlet</servlet-name>
+     	<servlet-class>UserPackage.UpdateProfileServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>UpdateProfileServlet</servlet-name>
+     	<url-pattern>/UpdateProfileServlet</url-pattern>
+     </servlet-mapping>
+     
+      <servlet>
+     	<servlet-name> AccountDeleteServlet</servlet-name>
+     	<servlet-class>UserPackage.AccountDeleteServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>AccountDeleteServlet</servlet-name>
+     	<url-pattern>/AccountDeleteServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     <servlet>
+    <servlet-name>AccountInsertServlet</servlet-name>
+    <servlet-class>manageAccount.AccountInsertServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AccountInsertServlet</servlet-name>
+    <url-pattern>/AccountInsertServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AccountUpdateServlet</servlet-name>
+    <servlet-class>manageAccount.AccountUpdateServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AccountUpdateServlet</servlet-name>
+    <url-pattern>/AccountUpdateServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AccDeleteServlet</servlet-name>
+    <servlet-class>manageAccount.AccDeleteServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AccDeleteServlet</servlet-name>
+    <url-pattern>/AccDeleteServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AccountGetAllServlet</servlet-name>
+    <servlet-class>manageAccount.AccountGetAllServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AccountGetAllServlet</servlet-name>
+    <url-pattern>/AccountGetAllServlet</url-pattern>
+</servlet-mapping>
+     
+     
+     
+</web-app>
